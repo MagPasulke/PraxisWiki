@@ -100,10 +100,6 @@ Auch hier zeigt der Assistent zuerst eine Karte. Nach dem Absenden steht dort **
 
 > **Hinweis:** Die Meldung in der App ersetzt nicht die persönliche Krankmeldung in der Praxis. Sie dient ausschließlich der Abbildung in der Zeitwirtschaft. Bitte informieren Sie die Praxis weiterhin wie gewohnt über Ihre Abwesenheit.
 
-Haben Sie an dem Tag schon genehmigten Urlaub, zeigt die Karte einen Hinweis: Die Praxisleitung muss dann den Urlaub anpassen.
-
-Krankheitstage stehen nicht auf der Startseite. So kann am gemeinsamen Bildschirm niemand mitlesen.
-
 ---
 
 ## Schritt 6: Stempelzeit korrigieren
