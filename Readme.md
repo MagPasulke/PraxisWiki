@@ -6,7 +6,7 @@ Anleitungen und Dokumentationen für verschiedene Tools und Prozesse in unserer 
 
 ## TimeMoto
 
-TimeMoto ist unsere Software zur Zeiterfassung. Hier finden Sie Anleitungen zur Erstanmeldung, zur Korrektur Ihrer Arbeitszeiten, zum Einreichen von Abwesenheiten wie Urlaub, Gleitzeitabbau oder Krankheit sowie zur Mitarbeiter-App am Praxis-PC.
+TimeMoto ist unsere Software zur Zeiterfassung. Hier finden Sie Anleitungen zur Erstanmeldung, zur Korrektur Ihrer Arbeitszeiten, zum Einreichen von Abwesenheiten wie Urlaub, Gleitzeitabbau oder Krankheit sowie zur Mitarbeiter-App.
 
 > [TimeMoto Cloud WebApp](https://cloud.timemoto.com/#/) | [TimeMoto Hilfe-Center](https://help.timemoto.com/de)
 

@@ -1,6 +1,6 @@
 # 4 – Mitarbeiter-App
 
-Dieses Dokument beschreibt, wie Sie die Mitarbeiter-App am Praxis-PC benutzen.
+Dieses Dokument beschreibt, wie Sie die Mitarbeiter-App benutzen.
 
 Mit der Mitarbeiter-App erledigen Sie Ihre Zeiterfassung ohne die TimeMoto Cloud. Sie können:
 
@@ -19,7 +19,7 @@ Alles, was Sie in der App absenden, landet in TimeMoto – so, als hätten Sie e
 
 ## Schritt 1: Anmelden
 
-Starten Sie am Praxis-PC die **Mitarbeiter-App**. Sie sehen die Seite **„Anmelden“**. Klicken Sie auf **„Anmelden“**. Oben rechts steht der Link **„Hilfe“** (siehe unten).
+Starten Sie die **Mitarbeiter-App**. Sie sehen die Seite **„Anmelden“**. Klicken Sie auf **„Anmelden“**. Oben rechts steht der Link **„Hilfe“** (siehe unten).
 
 ![Seite Anmelden](../assets/Mitarbeiter-App/anmelden.png)
 
@@ -31,7 +31,7 @@ Es öffnet sich die Anmeldeseite von TimeMoto. Melden Sie sich mit Ihren gewohnt
 
 ## Schritt 2: Startseite lesen
 
-Nach der Anmeldung sehen Sie oben links Ihren Namen. Prüfen Sie, dass es Ihr eigener Name ist.
+Nach der Anmeldung sehen Sie oben links Ihren Namen.
 
 ![Startseite nach der Anmeldung](../assets/Mitarbeiter-App/startseite.png)
 
@@ -100,10 +100,6 @@ Auch hier zeigt der Assistent zuerst eine Karte. Nach dem Absenden steht dort **
 
 > **Hinweis:** Die Meldung in der App ersetzt nicht die persönliche Krankmeldung in der Praxis. Sie dient ausschließlich der Abbildung in der Zeitwirtschaft. Bitte informieren Sie die Praxis weiterhin wie gewohnt über Ihre Abwesenheit.
 
-Haben Sie an dem Tag schon genehmigten Urlaub, zeigt die Karte einen Hinweis: Die Praxisleitung muss dann den Urlaub anpassen.
-
-Krankheitstage stehen nicht auf der Startseite. So kann am gemeinsamen Bildschirm niemand mitlesen.
-
 ---
 
 ## Schritt 6: Stempelzeit korrigieren
@@ -130,9 +126,7 @@ Der Assistent fragt **„Noch etwas?“**. Sie können gleich den nächsten Wuns
 
 ## Schritt 8: Sitzung beenden
 
-Wenn Sie fertig sind, klicken Sie oben rechts auf **„Sitzung beenden“**. Danach bleibt nichts von Ihnen auf dem PC: kein Chat, keine Daten, keine Anmeldung. Der nächste Kollege kann sich anmelden.
-
-> **Wichtig:** Bitte beenden Sie die Sitzung immer selbst, damit niemand in Ihrem Namen weitermacht.
+Wenn Sie fertig sind, klicken Sie oben rechts auf **„Sitzung beenden“**.
 
 Wenn Sie vergessen, die Sitzung zu beenden, meldet die App Sie nach **5 Minuten** ohne Eingabe automatisch ab. 30 Sekunden vorher fragt sie **„Sind Sie noch da?“**. Klicken Sie auf **„Ja, weiter“**, wenn Sie weiterarbeiten möchten.
 
